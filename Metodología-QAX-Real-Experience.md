@@ -14,9 +14,9 @@ Cada aprendiz ingresa a QAX Real Experience después de completar su nivel corre
 ## Repositorios por framework
 Cada framework tendrá su propio repositorio de automatización:
 
-- Automatización Apis con Playwright: _qax-real-exp-apis-pw_
+- [Automatización Apis con Playwright: _qax-real-exp-apis-pw_](https://github.com/QAX-Real-Experience/qax-real-exp-apis-pw)
 - Automatización Web con Playwright: _qax-real-exp-web-pw_
-- Automatización Apis con Serenity Rest: _qax-real-exp-apis-st_
+- [Automatización Apis con Serenity Rest: _qax-real-exp-apis-st_](https://github.com/QAX-Real-Experience/qax-real-exp-apis-st)
 - Automatización Apis con Serentiy BDD y Selenium : _qax-real-exp-web-st_
 - Automatización Apis con Robot Framework: _qax-real-exp-apis-rf_
 - Automatización Web con Robot Framework y Browser Library : _qax-real-exp-web-rf_
