@@ -15,7 +15,7 @@ Aquí encontrarás las reglas y lineamientos para colaborar en los proyectos rea
 - resolución de conflictos
 
 ## Accesos rápidos
-- [Metodología QAX Real Experience](#)
+- [Metodología QAX Real Experience](#Metodología-QAX-Real-Experience)
 - [Repositorios de Automatización](#)
 - [Estrategia de Branching](#)
 - [Flujo de Pull Requests](#)
