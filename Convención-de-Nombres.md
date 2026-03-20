@@ -1,5 +1,3 @@
-# Convención de Nombres
-
 ## Ramas principales
 - `main`
 - `develop`
