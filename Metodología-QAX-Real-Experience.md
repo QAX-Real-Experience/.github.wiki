@@ -1,5 +1,3 @@
-# Metodología QAX Real Experience
-
 QAX Real Experience es una metodología donde los aprendices viven la experiencia real de trabajar como QA Automation dentro de un equipo ágil que desarrolla un producto real.
 
 ## Objetivo
