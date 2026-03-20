@@ -1,4 +1,3 @@
-# Estrategia de Branching
 
 Para los repositorios de automatización de QAX Real Experience se definen dos ramas principales:
 
