@@ -1,1 +1,1 @@
-<img width="559" height="259" alt="qax_real_experience_square" src="https://github.com/user-attachments/assets/95ff1885-b432-406f-b261-d39f92bad9f9" />
+<img width="2489" height="197" alt="REDES DARK-03" src="https://github.com/user-attachments/assets/f14579fc-2269-4815-9674-9c08b76a51a9" />
