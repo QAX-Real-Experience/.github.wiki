@@ -1,6 +1,3 @@
-# Flujo de Pull Requests
-
-## Flujo oficial de entrega
 
 1. El aprendiz recibe una feature o tarea asignada.
 2. Actualiza la rama `main`.
