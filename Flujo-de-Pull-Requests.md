@@ -16,4 +16,5 @@
 ## Regla importante
 Ningún PR debe ser aprobado directamente por el TL de QA sin haber pasado primero por revisión en pares o feedback adicional
 
-<img width="1024" height="1536" alt="workflow-aprendiz" src="https://github.com/user-attachments/assets/1d17fd6f-e1d9-43d0-bf8a-e77579c90b48" />
+<img width="1024" height="1536" alt="workflow-aprendiz" src="https://github.com/user-attachments/assets/1e16191b-633a-4507-ad2e-525a2a4e31a9" />
+
