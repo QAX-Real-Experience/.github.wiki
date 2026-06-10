@@ -2,12 +2,12 @@
 ## Cómo evitar conflictos
 Para reducir conflictos entre ramas:
 
-- actualizar la rama `main` antes de crear una nueva feature branch
-- hacer commits pequeños y claros
-- abrir PRs a tiempo, sin acumular demasiados cambios
-- mantener sincronizada la rama feature si el trabajo se extiende
-- respetar naming conventions y estructura del proyecto
-- antes de enviar el PR a `develop` realizar un `pull` y si hay algun cambio nuevo realizar un merge en su rama `feature`
+- Actualizar la rama `main` antes de crear una nueva feature branch
+- Hacer commits pequeños y claros
+- Abrir PRs a tiempo, sin acumular demasiados cambios
+- Mantener sincronizada la rama feature si el trabajo se extiende
+- Respetar naming conventions y estructura del proyecto
+- Antes de enviar el PR a `develop` realizar un `pull` y si hay algun cambio nuevo realizar un merge en su rama `feature`
 
 ## Qué hacer si aparece un conflicto
 Si el Pull Request presenta conflictos con `develop`, el autor de la rama debe resolverlos antes de solicitar aprobación final.
@@ -26,6 +26,6 @@ Si el Pull Request presenta conflictos con `develop`, el autor de la rama debe r
 El conflicto debe ser resuelto por el autor del PR, no por el revisor ni por el TL de QA.
 
 ## Buenas prácticas
-- no resolver conflictos sin volver a ejecutar el proyecto
-- revisar imports, helpers, data providers y archivos de configuración
-- validar que no se haya sobrescrito trabajo ajeno
+- No resolver conflictos sin volver a ejecutar el proyecto
+- Revisar imports, helpers, data providers y archivos de configuración
+- Validar que no se haya sobrescrito trabajo ajeno
