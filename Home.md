@@ -4,15 +4,15 @@ Bienvenido a la documentación oficial de trabajo para los repositorios de autom
 
 Aquí encontrarás las reglas y lineamientos para colaborar en los proyectos reales del programa, incluyendo:
 
-- metodología de trabajo
-- repositorios por framework
-- estrategia de branching
-- convenciones de nombres
-- flujo de pull requests
-- revisión en pares
-- aprobación final
-- gestión de issues
-- resolución de conflictos
+- Metodología de trabajo
+- Repositorios por framework
+- Estrategia de branching
+- Convenciones de nombres
+- Flujo de pull requests
+- Revisión en pares
+- Aprobación final
+- Gestión de issues
+- Resolución de conflictos
 
 ## Accesos rápidos
 - [Metodología QAX Real Experience](Metodología-QAX-Real-Experience)
