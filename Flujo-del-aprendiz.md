@@ -1,7 +1,7 @@
 
 1. El aprendiz recibe una feature o tarea asignada.
-2. Actualiza la rama `develop`.
-3. Crea una rama feature desde `develop`.
+2. Actualiza la rama `main`.
+3. Crea una rama feature desde `main`.
 4. Desarrolla la automatización en su rama.
 5. Valida localmente su trabajo.
 6. Abre un Pull Request hacia `develop`.
